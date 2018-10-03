@@ -25,5 +25,7 @@ Atoms are made up of subatomic particles called protons, electrons, and neutrons
 
 Isotope = atoms or molecules that are missing neutrons or have extra neutrons
 
+
+
 # Ions
 
